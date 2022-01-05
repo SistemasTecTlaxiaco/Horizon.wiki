@@ -1,1 +1,1 @@
-Welcome to the Horizon wiki!
+Bienvenidos a este proyecto, el cual se tratara de  la creación de una aplicación que ayude  a la sociedad a aprender, cosas nuevas 
