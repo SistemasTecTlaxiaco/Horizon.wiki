@@ -1,1 +1,2 @@
-Welcome to the Horizon wiki!
+# HORIZON
+# EL ARTE DEL APRENDIZAJE AUTODIDACTA
