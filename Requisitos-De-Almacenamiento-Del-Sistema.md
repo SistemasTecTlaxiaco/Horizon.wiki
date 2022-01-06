@@ -1,2 +1,5 @@
-* RI-1 Recolectar información de los datos del asesor
-* RI-2 Recolectar información de los datos del estudiante
+## Requisitos De Almacenamiento Del Sistema
+
+![indo](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/informacion.PNG)
+  
+ilustración 1. REQUISITOS DE INFORMACION
