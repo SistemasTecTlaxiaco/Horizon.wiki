@@ -2,4 +2,4 @@
 
 ![indo](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/informacion.PNG)
   
-ilustración 1. REQUISITOS DE INFORMACION
+ilustración 2. REQUISITOS DE INFORMACION
