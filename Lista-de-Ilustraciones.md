@@ -15,6 +15,6 @@
 [fig.3]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-FUNCIONALES
 [fig.4]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
 [fig.5]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
-[fig.6]: https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/actor2.PNG
+[fig.6]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
 [fig.7]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES 
 [fig.8]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
