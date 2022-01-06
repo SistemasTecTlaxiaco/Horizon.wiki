@@ -9,11 +9,11 @@
 3. [Descripción Del Sistema][descripción]
 4. [Objetivos Del Sistema][objetivos]
 5. [Catálogos de requisitos del sistema][catálogos]
-> 5.1 [Requisitos De Almacenamiento De Información][almacenamiento]
-> 5.2 [Requisitos Funcionales][funcionales]
-> > > 5.2.1 [Diagramas De Caso De Uso][casos de uso]
-> > > 5.2.2 [Definición De Actores][actores]
-> > > 5.2.3 [Casos De Uso Del Sistema][casos de sistema]
+> * 5.1 [Requisitos De Almacenamiento De Información][almacenamiento]
+> * 5.2 [Requisitos Funcionales][funcionales]
+> > * 5.2.1 [Diagramas De Caso De Uso][casos de uso]
+> > * 5.2.2 [Definición De Actores][actores]
+> > * 5.2.3 [Casos De Uso Del Sistema][casos de sistema]
 
 
 
