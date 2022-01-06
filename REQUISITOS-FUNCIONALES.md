@@ -19,4 +19,4 @@ Descripción: la plataforma tendrá la opción de pago seguro por curso
 
 ![xzzc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/funcionales.PNG)
 
-      ilustración 3. Requisitos funcionales
+      ilustración 4. Requisitos funcionales
