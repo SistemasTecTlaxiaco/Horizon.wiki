@@ -2,20 +2,32 @@
 * [Home][home]
 * [Portada][PORTADA]
 * [índice][índice]
+* [Lista De Figuras][figuras]
+* [Lista De Tablas][tablas]
 * [Introducción][introducción]
-* [Participantes Del Proyecto][participantes]
-* [Descripción Del Sistema][descripción]
-* [Objetivos Del Sistema][objetivos]
-* [Catálogos de requisitos del sistema][catálogos]
-* [Requisitos Funcionales][funcionales]
+2. [Participantes Del Proyecto][participantes]
+3. [Descripción Del Sistema][descripción]
+4. [Objetivos Del Sistema][objetivos]
+5. [Catálogos de requisitos del sistema][catálogos]
+> 5.1 [Requisitos De Almacenamiento De Información][almacenamiento]
+> 5.2 [Requisitos Funcionales][funcionales]
+> > > 5.2.1 [Diagramas De Caso De Uso][casos de uso]
+> > > 5.2.2 [Definición De Actores][actores]
+> > > 5.2.3 [Casos De Uso Del Sistema][casos de sistema]
+
 
 
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
 [portada]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PORTADA
 [Índice]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/%C3%8DNDICE
+[figuras]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Figuras
+[tablas]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Tablas
 [Introducción]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/INTRODUCCI%C3%93N
 [participantes]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PARTICIPANTES-DEL-PROYECTO
 [descripción]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/DESCRIPCI%C3%93N-DEL-SISTEMA
 [objetivos]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/OBJETIVOS-DEL-SISTEMA
 [catálogos]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/C%C3%81TALOGO-DE-REQUISITOS-DEL-SISTEMA
 [funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-FUNCIONALES
+[casos de uso]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
+[actores]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
+[casos del sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
