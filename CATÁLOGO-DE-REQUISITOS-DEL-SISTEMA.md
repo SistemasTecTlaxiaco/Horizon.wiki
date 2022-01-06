@@ -1,4 +1,4 @@
-# CÁTALOGO DE REQUISITOS DEL SISTEMA 
+# CATÁLOGO DE REQUISITOS DEL SISTEMA 
 ### REQUISITOS DE INFORMACION 
 ![SX](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/informacion.PNG)
 ### REQUISITOS FUNCIONALES
