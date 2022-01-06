@@ -3,7 +3,7 @@
 > > > # **Instituto Tecnológico de Tlaxiaco**
 > > > ### **Docente:** ING José Alfredo Román Cruz
 > > > ### **Materia:** FUNDAMENTOS DE INGENERIA DE SOFTWARE
-> > > ### APRENDIZAJE OLINE 
+> > > ### HORIZON
 > > > ### **PROYECTO FINAL**
 > > > ### **TLAXIACO, OAX A 02 DE ENERO DEL 2022**
 > > > ### **REALIZADO POR:**
