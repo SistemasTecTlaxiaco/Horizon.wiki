@@ -4,7 +4,7 @@
 * [índice][índice]
 * [Lista De Figuras][figuras]
 * [Lista De Tablas][tablas]
-* [Introducción][introducción]
+1. [Introducción][introducción]
 2. [Participantes Del Proyecto][participantes]
 3. [Descripción Del Sistema][descripción]
 4. [Objetivos Del Sistema][objetivos]
@@ -14,7 +14,8 @@
 > > * 5.2.1 [Diagramas De Caso De Uso][casos de uso]
 > > * 5.2.2 [Definición De Actores][actores]
 > > * 5.2.3 [Casos De Uso Del Sistema][casos de sistema]
-
+> * 5.3 [Requisitos No Funcionales][no funcionales]
+6. [Matriz De Rastreabilidad Objetivos/Requisitos][matriz]
 
 
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
@@ -31,3 +32,5 @@
 [casos de uso]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
 [actores]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
 [casos de sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
+[no funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES
+[matriz]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
