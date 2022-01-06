@@ -11,4 +11,4 @@
 
 ![No funcional](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/no%20funcionales.PNG)
      
-       ilustración 4. Requisitos no Funcionales
+       ilustración 9. Requisitos no Funcionales
