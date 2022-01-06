@@ -1,6 +1,7 @@
-# **Bienvenido  a HORIZON  clases online**
+# BIENVENIDOS   A HORIZON
+![BIEN](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/pngfind.com-bienvenidos-png-6271411%20(1).jpg)
 
-> Bienvenidos a este proyecto, el cual se tratara de  la creación de una aplicación que ayude  a la sociedad a aprender, cosas nuevas 
+# HORIZON UNA APLICACION QUE GENERARA GANANCIAS EXTRAS Y CONOCIMIENTOS A USUARIOS 
 
 ![HORIZON](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/logo_large.png)
 
