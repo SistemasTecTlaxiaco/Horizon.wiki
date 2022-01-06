@@ -10,4 +10,9 @@
 ## [5. Catalogo de requisitos ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/C%C3%81TALOGO-DE-REQUISITOS-DEL-SISTEMA)
 ## [5.1  Catalogo de requisitos ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/C%C3%81TALOGO-DE-REQUISITOS-DEL-SISTEMA)
 ## [5.2  Requisitos funcionales ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-FUNCIONALES)
-## [5.1.  Catalogo de requisitos ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/C%C3%81TALOGO-DE-REQUISITOS-DEL-SISTEMA)
+## [5.2.1  Diagramas de casos de uso ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso)
+## [5.2.2  Definición de actores ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores)
+## [5.2.3  Casos de uso del sistema ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores)
+## [5.3  Requisitos no funcionales ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES)
+## [6 Matriz de rastreabilidad objetivos/requisitos](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
+
