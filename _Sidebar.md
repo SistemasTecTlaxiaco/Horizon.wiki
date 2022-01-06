@@ -30,4 +30,4 @@
 [funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-FUNCIONALES
 [casos de uso]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
 [actores]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
-[casos del sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
+[casos de sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
