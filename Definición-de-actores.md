@@ -2,7 +2,7 @@
  ## Actores
 ![admin](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/admin.PNG)
 
-ilustración 5. administrador del sistema
+ilustración 6. administrador del sistema
 
 ![ac1](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/actor1.PNG)
 
@@ -11,7 +11,7 @@ ilustración 5. administrador del sistema
   ## Usuario 
 ![sdaf](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/usuario.PNG)
 
-ilustración 6. usuario
+ilustración 7. usuario
 
 ![ac2](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/actor2.PNG)
 
