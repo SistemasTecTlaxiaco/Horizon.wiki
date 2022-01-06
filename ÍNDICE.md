@@ -1,6 +1,3 @@
-## **Índice**
-## **Índice**
-
 ## [Lista de Figuras ](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Figuras)
 ##  [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Tablas)
 ## [ Introducción](https://github.com/SistemasTecTlaxiaco/Horizon/wiki/INTRODUCCI%C3%93N)
