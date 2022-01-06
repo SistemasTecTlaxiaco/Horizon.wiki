@@ -5,7 +5,7 @@
 * [Ilustración 5: Diagrama De Casos De Uso][fig.4]
 * [Ilustración 6: Administrador Del Sistema][fig.5]
 * [Ilustración 7: Usuario][fig.6]
-
+* [Ilustración 8: Representación De Casos De Uso Del Sistema][fig.9]
 * [Ilustración 9: Requisitos No Funcionales][fig.7]
 * [Ilustración 10: Matriz de Rastreabilidad objetivos/requisitos][fig.8]
 
@@ -16,5 +16,6 @@
 [fig.4]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
 [fig.5]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
 [fig.6]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
+[fig.9]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
 [fig.7]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES 
 [fig.8]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
