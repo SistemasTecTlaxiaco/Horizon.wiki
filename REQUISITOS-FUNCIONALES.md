@@ -14,6 +14,9 @@ Descripción: La plataforma contara con buscador de   cursos online, clases en l
 
 * R05                  Evaluación.
 Descripción: La plataforma tendrá la opción de evaluación del instructor, al término de cada clase o curso.
-
 * R06                   seguridad de pagos.
 Descripción: la plataforma tendrá la opción de pago seguro por curso
+
+![xzzc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/funcionales.PNG)
+
+      ilustración 3. Requisitos funcionales
