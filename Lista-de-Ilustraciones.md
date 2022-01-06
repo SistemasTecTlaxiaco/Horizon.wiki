@@ -6,8 +6,8 @@
 * [Ilustración 6: Administrador Del Sistema][fig.5]
 * [Ilustración 7: Usuario][fig.6]
 
-* [Ilustración 8: Requisitos No Funcionales][fig.7]
-* [Ilustración 9: Matriz de Rastreabilidad objetivos/requisitos][fig.8]
+* [Ilustración 9: Requisitos No Funcionales][fig.7]
+* [Ilustración 10: Matriz de Rastreabilidad objetivos/requisitos][fig.8]
 
 
 [fig.1]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/C%C3%81TALOGO-DE-REQUISITOS-DEL-SISTEMA 
