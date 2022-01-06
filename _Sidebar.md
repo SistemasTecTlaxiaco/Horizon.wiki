@@ -2,7 +2,7 @@
 * [Home][home]
 * [Portada][PORTADA]
 * [índice][índice]
-* [Lista De Figuras][figuras]
+* [Lista De Ilustraciones][figuras]
 * [Lista De Tablas][tablas]
 1. [Introducción][introducción]
 2. [Participantes Del Proyecto][participantes]
@@ -21,7 +21,7 @@
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
 [portada]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PORTADA
 [Índice]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/%C3%8DNDICE
-[figuras]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Figuras
+[figuras]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Ilustraciones
 [tablas]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Tablas
 [Introducción]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/INTRODUCCI%C3%93N
 [participantes]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PARTICIPANTES-DEL-PROYECTO
