@@ -27,7 +27,7 @@
 [participantes]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PARTICIPANTES-DEL-PROYECTO
 [descripción]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/DESCRIPCI%C3%93N-DEL-SISTEMA
 [objetivos]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/OBJETIVOS-DEL-SISTEMA
-[catálogos]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/C%C3%81TALOGO-DE-REQUISITOS-DEL-SISTEMA
+[catálogos]:https://github.com/SistemasTecTlaxiaco/Horizon/wiki/CAT%C3%81LOGO-DE-REQUISITOS-DEL-SISTEMA
 [almacenamiento]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Requisitos-De-Almacenamiento-Del-Sistema
 [funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-FUNCIONALES
 [casos de uso]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
