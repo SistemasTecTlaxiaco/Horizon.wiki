@@ -4,22 +4,22 @@
 
       ilustración 4. Requisitos funcionales
 
-![QWERTY](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/RF1.jpg)
+![zxc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/CASO%201.png)
 
      ilustración 4.1 RF-01
 
-![QWERTY](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/RF2.jpg)
+![zxc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/CASO%202.png)
 
      ilustración 4.2 RF-02
-![QWERTY](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/RF3.jpg)
+![zxc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/CASO%203.png)
 
      ilustración 4.3 RF-03
-![QWERTY](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/RF4.jpg)
+![zxc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/CASO%204.png)
 
      ilustración 4.4 RF-04
-![QWERTY](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/RF5.jpg)
+![zxc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/CASO%205.png)
 
      ilustración 4.5 RF-05
-![QWERTY](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/RF6.jpg)
+![zxc](https://github.com/SistemasTecTlaxiaco/Horizon/blob/main/CASO%206.png)
 
      ilustración 4.6 RF-06
