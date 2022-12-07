@@ -10,4 +10,4 @@
 
 ![sc3](https://github.com/SistemasTecTlaxiaco/Horizon/blob/Desarrollo/Screenshot_2.jpg)
 
-     Ilustración 13. Status aprobado
+     Ilustración 13. Resultados
