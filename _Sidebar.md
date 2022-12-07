@@ -24,9 +24,10 @@
 2.  [Diseño de mockup Sprint 3]
 3.  [Codificación de contrato Sprint 4]
 4.  [Pruebas]
-5.  [Métricas de calidad]
-6.  [Test Trail]
-7.  [Estructura de Desglose de Trabajo (EDT)]
+5.  [Complejidad ciclomatica]
+6.  [Métricas de calidad]
+7.  [Test Trail]
+8.  [Estructura de Desglose de Trabajo (EDT)]
 *   [Conclusión]
 
 
@@ -51,6 +52,7 @@
 [Diseño de mockup Sprint 3]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Dise%C3%B1o-de-mockup-Sprint-3
 [Codificación de contrato Sprint 4]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Codificaci%C3%B3n-de-contrato-Sprint-4
 [Pruebas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Pruebas
+[Complijidad ciclomatica]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Complejidad-ciclomatica
 [Métricas de calidad]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/M%C3%A9tricas-de-Calidad
 [Test Trail]:https://github.com/SistemasTecTlaxiaco/actividad-6-practica-de-calidad-de-testrail-con-wallet-entrevista-gestion-de-proyectos/issues/1
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/actividad-7-estructura-de-desglose-de-trabajo-edt-entrevista-gestion-de-proyectos/issues/1
