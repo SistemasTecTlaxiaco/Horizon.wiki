@@ -52,7 +52,7 @@
 [Diseño de mockup Sprint 3]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Dise%C3%B1o-de-mockup-Sprint-3
 [Codificación de contrato Sprint 4]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Codificaci%C3%B3n-de-contrato-Sprint-4
 [Pruebas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Pruebas
-[Complijidad ciclomatica]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Complejidad-ciclomatica
+[Complejidad ciclomatica]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Complejidad-ciclomatica
 [Métricas de calidad]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/M%C3%A9tricas-de-Calidad
 [Test Trail]:https://github.com/SistemasTecTlaxiaco/actividad-6-practica-de-calidad-de-testrail-con-wallet-entrevista-gestion-de-proyectos/issues/1
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/actividad-7-estructura-de-desglose-de-trabajo-edt-entrevista-gestion-de-proyectos/issues/1
