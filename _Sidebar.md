@@ -36,11 +36,11 @@
 14.  [Codificación de contrato Sprint 4]
 15.  [Pruebas]
 
-*   [Conclusión]
+16.  [Conclusión]
 
 # Anexos Cierre
 
-16.  [Acta de acuerdo de las reuniones]
+17.  [Acta de acuerdo de las reuniones]
 
 
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
