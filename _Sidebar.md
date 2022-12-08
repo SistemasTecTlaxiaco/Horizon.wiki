@@ -31,9 +31,9 @@
 11.  [Diagrama de clases]
 
 # Metodologia de desarrollo Ejecución
-12.  [Diseño de mockup Sprint 3]
-13.  [Codificación de contrato Sprint 4]
-14.  [Pruebas]
+13.  [Diseño de mockup Sprint 3]
+14.  [Codificación de contrato Sprint 4]
+15.  [Pruebas]
 
 *   [Conclusión]
 
