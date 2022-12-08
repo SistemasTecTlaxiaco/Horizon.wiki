@@ -70,4 +70,4 @@
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Estructura-de-Desglose-de-Trabajo-(EDT)
 [Metodologia de desarrollo]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Metodolog%C3%ADa-de-desarrollo
 [Conclusión]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Conclusion
-[Acta de acuerdo de las reuniones]: #
+[Acta de acuerdo de las reuniones]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Acta-de-acuerdo-de-las-reuniones
