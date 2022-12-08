@@ -2,24 +2,24 @@
 
 ![1](https://user-images.githubusercontent.com/72048090/173442946-cc79939a-d4ac-43c8-b29a-c6efce5a1107.png)
 
-             ilustración 20. Codigo Model.ts (Parte 1)
+             ilustración 55. Codigo Model.ts (Parte 1)
 
 ![2](https://user-images.githubusercontent.com/72048090/173443236-ba0019f5-f78a-4485-a509-a397d0330573.png)
 
-             ilustración 21. Codigo Model.ts (Parte 2)
+             ilustración 56. Codigo Model.ts (Parte 2)
 
 ![1655155787575](https://user-images.githubusercontent.com/72048090/173448888-1dc5ec5a-66d7-43fc-8d95-600c73875088.jpg)
 
-             ilustración 22. Codigo Index.ts (Parte 1)
+             ilustración 57. Codigo Index.ts (Parte 1)
 
 ![1655155787603](https://user-images.githubusercontent.com/72048090/173448960-17999d66-c538-4a79-907a-d0986ab997c5.jpg)
 
-             ilustración 23. Codigo Index.ts (Parte 2)
+             ilustración 58. Codigo Index.ts (Parte 2)
 
 ![1655155787588](https://user-images.githubusercontent.com/72048090/173449113-a98c3643-f6b6-4e37-a619-0b3271bdaab0.jpg)
 
-             ilustración 24. Codigo Index.ts (Parte 3)
+             ilustración 59. Codigo Index.ts (Parte 3)
 
 ![1655155787560](https://user-images.githubusercontent.com/72048090/173449161-fcca1062-d2cc-4765-9378-e9656f9ff5b1.jpg)
 
-             ilustración 25. Codigo Index.ts (Parte 4)
+             ilustración 60. Codigo Index.ts (Parte 4)
