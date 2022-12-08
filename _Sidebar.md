@@ -38,6 +38,10 @@
 
 *   [Conclusión]
 
+# Anexos Cierre
+
+16.  [Acta de acuerdo de las reuniones]
+
 
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
 [portada]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PORTADA
@@ -66,3 +70,4 @@
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Estructura-de-Desglose-de-Trabajo-(EDT)
 [Metodologia de desarrollo]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Metodolog%C3%ADa-de-desarrollo
 [Conclusión]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Conclusi%C3%B3n
+[Acta de acuerdo de las reuniones]: #
