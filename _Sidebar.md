@@ -1,5 +1,6 @@
 # Caracteristicas del producto
 * [Home][home]
+#Producto DRS Inicio
 * [Portada][PORTADA]
 * [índice][índice]
 * [Lista De Ilustraciones][figuras]
@@ -18,16 +19,23 @@
 6. [Matriz De Rastreabilidad Objetivos/Requisitos][matriz]
 
 
-# DOCUMENTO DE ARQUITECTURA
+# Planeación
 
+1.  [Estructura de Desglose de Trabajo (EDT)]
+6.  [Métricas de calidad]
+7.  [Test Trail]
+5.  [Complejidad ciclomatica]
+
+# Producto DRA
 1.  [Diagrama de clases]
+
+# Metodologia de desarrollo Ejecución
 2.  [Diseño de mockup Sprint 3]
 3.  [Codificación de contrato Sprint 4]
 4.  [Pruebas]
-5.  [Complejidad ciclomatica]
-6.  [Métricas de calidad]
-7.  [Test Trail]
-8.  [Estructura de Desglose de Trabajo (EDT)]
+
+
+
 *   [Conclusión]
 
 
