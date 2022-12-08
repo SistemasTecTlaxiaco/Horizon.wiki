@@ -29,6 +29,7 @@
 
 # Producto DRA
 11.  [Diagrama de clases]
+12.  [Metodologia de desarrollo]
 
 # Metodologia de desarrollo Ejecución
 13.  [Diseño de mockup Sprint 3]
@@ -63,4 +64,5 @@
 [Métricas de calidad]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/M%C3%A9tricas-de-Calidad
 [Test Trail]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Test-Case-(Test-Rail)
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Estructura-de-Desglose-de-Trabajo-(EDT)
+[Metodologia de desarrollo]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Metodolog%C3%ADa-de-desarrollo
 [Conclusión]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Conclusi%C3%B3n
