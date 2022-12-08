@@ -22,20 +22,18 @@
 
 # Planeación
 
-1.  [Estructura de Desglose de Trabajo (EDT)]
-6.  [Métricas de calidad]
-7.  [Test Trail]
-5.  [Complejidad ciclomatica]
+7.  [Estructura de Desglose de Trabajo (EDT)]
+8.  [Métricas de calidad]
+9.  [Test Trail]
+10.  [Complejidad ciclomatica]
 
 # Producto DRA
-1.  [Diagrama de clases]
+11.  [Diagrama de clases]
 
 # Metodologia de desarrollo Ejecución
-2.  [Diseño de mockup Sprint 3]
-3.  [Codificación de contrato Sprint 4]
-4.  [Pruebas]
-
-
+12.  [Diseño de mockup Sprint 3]
+13.  [Codificación de contrato Sprint 4]
+14.  [Pruebas]
 
 *   [Conclusión]
 
