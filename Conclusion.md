@@ -1,0 +1,2 @@
+ ## El proyecto Horizon esta creada  para mejorar el conocimiento y aprendizaje de los usuarios de todo  México y todo el mundo con una metodología de aprendizaje a distancia , fue creado mediante  el contrato inteligente y tecnología NEAR en la web 3.0. la  wiki,  es una  recopilación  de todo los documentos necesarios  que conlleva a realizar este proyecto, ya que es  de suma importancia tenerlos. su implementación fue  la  tecnología web 3.0 ya que es una  nueva tecnología que esta hoy en la web, que nos ofrece una seguridad de identidad y privacidad a cada usuario.
+
