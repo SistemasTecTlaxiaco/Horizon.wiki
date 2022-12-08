@@ -1,4 +1,4 @@
-# My menu
+# Caracteristicas del producto
 * [Home][home]
 * [Portada][PORTADA]
 * [índice][índice]
