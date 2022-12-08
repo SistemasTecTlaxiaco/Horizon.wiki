@@ -63,7 +63,7 @@
 [Diagrama de clases]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagrama-de-clases
 [Diseño de mockup Sprint 3]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Dise%C3%B1o-de-mockup-Sprint-3
 [Codificación de contrato Sprint 4]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Codificaci%C3%B3n-de-contrato-Sprint-4
-[Pruebas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Pruebas
+[Pruebas]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Puebas-unitarias
 [Complejidad ciclomatica]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Complejidad-ciclomatica
 [Métricas de calidad]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/M%C3%A9tricas-de-Calidad
 [Test Trail]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Test-Case-(Test-Rail)
