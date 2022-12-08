@@ -54,6 +54,6 @@
 [Pruebas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Pruebas
 [Complejidad ciclomatica]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Complejidad-ciclomatica
 [Métricas de calidad]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/M%C3%A9tricas-de-Calidad
-[Test Trail]:https://github.com/SistemasTecTlaxiaco/actividad-6-practica-de-calidad-de-testrail-con-wallet-entrevista-gestion-de-proyectos/issues/1
+[Test Trail]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Test-Case-(Test-Rail)
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Estructura-de-Desglose-de-Trabajo-(EDT)
 [Conclusión]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Conclusi%C3%B3n
